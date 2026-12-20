@@ -16,13 +16,3 @@ Repositorio del proyecto de plataforma de e-learning **EduTechX** desarrollado p
 - `main`: Rama principal con documentación y configuración base del proyecto.
 - `ET_MIB`: Rama de trabajo donde se carga y versiona el script `scripts/Mover-ScriptsSQL.ps1`.
 
-## Cómo subir este repositorio local a GitHub
-
-1. Crea un repositorio vacío en GitHub llamado `EduTechX_Kael_Avalos` (sin inicializar README ni `.gitignore`).
-2. Ejecuta los siguientes comandos dentro de la carpeta del proyecto:
-
-```powershell
-git remote add origin https://github.com/<TU_USUARIO>/EduTechX_Kael_Avalos.git
-git push -u origin main
-git push -u origin ET_MIB
-```
