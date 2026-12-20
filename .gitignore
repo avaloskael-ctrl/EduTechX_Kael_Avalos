@@ -1,0 +1,9 @@
+# Logs de ejecucion local
+logs/
+
+# Directorio local que simula la ubicacion remota segura
+ubicacion_remota_segura/
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
