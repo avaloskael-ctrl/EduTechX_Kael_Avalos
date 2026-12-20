@@ -22,7 +22,7 @@ Repositorio del proyecto de plataforma de e-learning **EduTechX** desarrollado p
 2. Ejecuta los siguientes comandos dentro de la carpeta del proyecto:
 
 ```powershell
-git remote add origin https://github.com/<TU_USUARIO>/EduTechX_Kael_Avalos.git
+git remote add origin https://github.com/avaloskael-ctrl/EduTechX_Kael_Avalos.git
 git push -u origin main
 git push -u origin ET_MIB
 ```
